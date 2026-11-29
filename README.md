@@ -22,7 +22,7 @@ São Luís - Brazil 🇧🇷
 Designing immersive, accessible and high-performance digital experiences.
 
 > currently_learning
-Java | Spring Boot | REST APIs | System Design
+Python | Django | REST APIs | System Design
 ```
 
 ---
@@ -35,7 +35,7 @@ Java | Spring Boot | REST APIs | System Design
 
 ```bash
 Front-end  : HTML | CSS | JavaScript | React
-Back-end   : Java | Spring Boot | Python
+Back-end   : Python | Django
 Database   : PostgreSQL | MySQL 
 Tools      : Git | GitHub | VS Code
 Design     : Figma
